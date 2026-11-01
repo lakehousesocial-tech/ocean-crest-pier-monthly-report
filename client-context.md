@@ -77,6 +77,16 @@
 
 **Goals set:**
 - [ ] Improve Instagram engagement quality — rate fell from 6.93% to 4.08% this period. <!-- check: instagram.engagementRate > 6.93 -->
-- [ ] Diversify TikTok content — one post drove 44% of this period's total; publish more posts capable of carrying reach on their own rather than relying on a single standout. <!-- check: tiktok.topPostShare < 44.2 -->
+- [x] Diversify TikTok content — one post drove 44% of this period's total; publish more posts capable of carrying reach on their own rather than relying on a single standout. <!-- check: tiktok.topPostShare < 44.2 -->
 - [ ] Improve Facebook engagement quality — rate fell from 1.28% to 1.04% this period. <!-- check: facebook.engagementRate > 1.28 -->
 - [ ] Close the engagement gap on Facebook — trailing TikTok by 3.9 points (1.04% vs. 4.92%). Borrow whatever content approach is working on TikTok. <!-- check: facebook.engagementRate > 1.04 -->
+
+### October
+
+**What changed:** Instagram: 28 vs. 17 posts, engagement down (6.90% → 3.65%). TikTok: 5 vs. 4 posts, engagement down (6.56% → 4.74%). Facebook: 33 vs. 22 posts, engagement down (1.28% → 0.92%).
+
+**Goals set:**
+- [ ] Improve Instagram engagement quality — rate fell from 6.90% to 3.65% this period. <!-- check: instagram.engagementRate > 6.9 -->
+- [ ] Improve TikTok engagement quality — rate fell from 6.56% to 4.74% this period. <!-- check: tiktok.engagementRate > 6.56 -->
+- [ ] Improve Facebook engagement quality — rate fell from 1.28% to 0.92% this period. <!-- check: facebook.engagementRate > 1.28 -->
+- [ ] Close the engagement gap on Facebook — trailing TikTok by 3.8 points (0.92% vs. 4.74%). Borrow whatever content approach is working on TikTok. <!-- check: facebook.engagementRate > 0.92 -->
