@@ -87,6 +87,16 @@
 
 **Goals set:**
 - [ ] Improve Instagram engagement quality — rate fell from 6.90% to 3.65% this period. <!-- check: instagram.engagementRate > 6.9 -->
-- [ ] Improve TikTok engagement quality — rate fell from 6.56% to 4.74% this period. <!-- check: tiktok.engagementRate > 6.56 -->
-- [ ] Improve Facebook engagement quality — rate fell from 1.28% to 0.92% this period. <!-- check: facebook.engagementRate > 1.28 -->
-- [ ] Close the engagement gap on Facebook — trailing TikTok by 3.8 points (0.92% vs. 4.74%). Borrow whatever content approach is working on TikTok. <!-- check: facebook.engagementRate > 0.92 -->
+- [x] Improve TikTok engagement quality — rate fell from 6.56% to 4.74% this period. <!-- check: tiktok.engagementRate > 6.56 -->
+- [x] Improve Facebook engagement quality — rate fell from 1.28% to 0.92% this period. <!-- check: facebook.engagementRate > 1.28 -->
+- [x] Close the engagement gap on Facebook — trailing TikTok by 3.8 points (0.92% vs. 4.74%). Borrow whatever content approach is working on TikTok. <!-- check: facebook.engagementRate > 0.92 -->
+
+### November
+
+**What changed:** Instagram: 24 vs. 28 posts, engagement up (3.70% → 4.11%). TikTok: 5 vs. 5 posts, engagement up (4.12% → 7.61%). Facebook: 31 vs. 33 posts, engagement down (2.72% → 2.33%).
+
+**Goals set:**
+- [ ] Maintain Instagram's current posting cadence and engagement level — no concerning trend this period; keep up the consistency next period. <!-- check: instagram.postCount >= 24 -->
+- [ ] Diversify TikTok content — one post drove 46% of this period's total; publish more posts capable of carrying reach on their own rather than relying on a single standout. <!-- check: tiktok.topPostShare < 46.3 -->
+- [ ] Improve Facebook engagement quality — rate fell from 2.72% to 2.33% this period. <!-- check: facebook.engagementRate > 2.72 -->
+- [ ] Close the engagement gap on Facebook — trailing TikTok by 5.3 points (2.33% vs. 7.61%). Borrow whatever content approach is working on TikTok. <!-- check: facebook.engagementRate > 2.33 -->
