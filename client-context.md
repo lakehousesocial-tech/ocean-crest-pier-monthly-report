@@ -96,7 +96,17 @@
 **What changed:** Instagram: 24 vs. 28 posts, engagement up (3.70% → 4.11%). TikTok: 5 vs. 5 posts, engagement up (4.12% → 7.61%). Facebook: 31 vs. 33 posts, engagement down (2.72% → 2.33%).
 
 **Goals set:**
-- [ ] Maintain Instagram's current posting cadence and engagement level — no concerning trend this period; keep up the consistency next period. <!-- check: instagram.postCount >= 24 -->
-- [ ] Diversify TikTok content — one post drove 46% of this period's total; publish more posts capable of carrying reach on their own rather than relying on a single standout. <!-- check: tiktok.topPostShare < 46.3 -->
+- [x] Maintain Instagram's current posting cadence and engagement level — no concerning trend this period; keep up the consistency next period. <!-- check: instagram.postCount >= 24 -->
+- [x] Diversify TikTok content — one post drove 46% of this period's total; publish more posts capable of carrying reach on their own rather than relying on a single standout. <!-- check: tiktok.topPostShare < 46.3 -->
 - [ ] Improve Facebook engagement quality — rate fell from 2.72% to 2.33% this period. <!-- check: facebook.engagementRate > 2.72 -->
 - [ ] Close the engagement gap on Facebook — trailing TikTok by 5.3 points (2.33% vs. 7.61%). Borrow whatever content approach is working on TikTok. <!-- check: facebook.engagementRate > 2.33 -->
+
+### December
+
+**What changed:** Instagram: 30 vs. 24 posts, engagement up (4.16% → 5.13%). TikTok: 7 vs. 5 posts, engagement down (6.83% → 6.59%). Facebook: 56 vs. 31 posts, engagement up (2.29% → 2.30%).
+
+**Goals set:**
+- [ ] Maintain Instagram's current posting cadence and engagement level — no concerning trend this period; keep up the consistency next period. <!-- check: instagram.postCount >= 30 -->
+- [ ] Improve TikTok engagement quality — rate fell from 6.83% to 6.59% this period. <!-- check: tiktok.engagementRate > 6.83 -->
+- [ ] Maintain Facebook's current posting cadence and engagement level — no concerning trend this period; keep up the consistency next period. <!-- check: facebook.postCount >= 56 -->
+- [ ] Close the engagement gap on Facebook — trailing TikTok by 4.3 points (2.30% vs. 6.59%). Borrow whatever content approach is working on TikTok. <!-- check: facebook.engagementRate > 2.3 -->
